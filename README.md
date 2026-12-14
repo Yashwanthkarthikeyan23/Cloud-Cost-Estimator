@@ -1,117 +1,123 @@
-# ☁️ CloudScope – Cloud Cost Estimator
+# ☁️ CloudScope – Multi-Cloud Cost Estimation Platform
 
-A modern and responsive cloud cost estimation dashboard that helps developers compare estimated infrastructure costs across **Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP).**
+CloudScope is a cloud cost estimation and comparison platform designed to help developers, IT professionals, and businesses evaluate infrastructure costs across Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP).
 
-## 🚀 Features
+The platform simplifies cloud budgeting by providing an interactive dashboard, resource-based cost calculations, provider comparisons, and detailed cost breakdowns.
 
-- 🌐 Compare AWS, Azure, and GCP pricing.
-- 💻 Interactive workload and resource configuration.
-- 📊 Monthly and yearly cost estimation.
-- 💰 Automatically identify the cheapest cloud provider.
-- 📦 Compute, object storage, database, and data transfer estimates.
-- 💾 Save, load, and delete cost scenarios.
-- 📥 Export cost breakdowns as CSV.
-- 📋 Copy cloud cost comparison summaries.
-- 🌙 Dark and Light mode.
-- 📱 Fully responsive interface.
-- ✅ Automated calculator tests.
+## 🚀 Key Features
 
-## 🛠️ Tech Stack
+- **Multi-Cloud Cost Comparison:** Compare infrastructure costs across AWS, Azure, and Google Cloud.
+- **Resource-Based Estimation:** Calculate costs based on compute, storage, database, and data transfer requirements.
+- **Monthly & Yearly Analysis:** View estimated infrastructure expenses across different billing periods.
+- **Cost Optimization:** Identify lower-cost provider options based on configured pricing and resource requirements.
+- **Scenario Management:** Create, save, load, duplicate, and manage cloud cost configurations.
+- **Interactive Dashboard:** Monitor estimated expenses through a modern dashboard.
+- **Cost Report Export:** Export cost breakdowns in CSV format.
+- **Theme Customization:** Switch between dark and light modes.
+- **Responsive Design:** Access the platform across desktop and mobile devices.
 
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Backend:** Node.js, Express.js
-- **Data:** JSON
-- **Testing:** Node.js Test Runner
+## 🛠️ Technology Stack
 
-## 📂 Project Structure
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | UI design and responsive styling |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Server-side application |
+| JSON | Cloud pricing configuration |
+| Node.js Test Runner | Application testing |
 
-```text
-cloud-cost-estimator/
-├── data/
-│   └── pricing.json
-├── lib/
-│   └── estimator.js
-├── public/
-│   ├── index.html
-│   ├── styles.css
-│   └── script.js
-├── test/
-│   └── estimator.test.js
-├── server.js
-├── package.json
-└── README.md
-```
+## 🏗️ System Architecture
 
-## ⚙️ Installation & Setup
+CloudScope follows a modular application architecture:
 
-**Prerequisites:**
-- Node.js 18+
+1. **Frontend Layer:** Provides the interactive dashboard and user interface.
+2. **Backend Layer:** Handles application requests and cost estimation operations.
+3. **Estimation Engine:** Processes resource configurations and calculates estimated infrastructure costs.
+4. **Pricing Data Layer:** Maintains provider pricing configurations for cost calculations.
+5. **Reporting Layer:** Generates downloadable cost comparison reports.
+
+## 💻 Installation & Setup
+
+### Prerequisites
+
+- Node.js 18 or above
 - npm
 - Git
 
-### Step 1: Clone Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Yashwanthkarthikeyan23/cloud-cost-estimator.git
 ```
 
-### Step 2: Navigate to Project
+### Navigate to Project Directory
 
 ```bash
 cd cloud-cost-estimator
 ```
 
-### Step 3: Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 4: Start Application
+### Start the Application
 
 ```bash
 npm start
 ```
 
-### Step 5: Open in Browser
+### Access the Dashboard
+
+Open your browser and visit:
 
 ```text
 http://localhost:3000
 ```
 
-## 🧪 Run Tests
+## 🧪 Testing
+
+Run the automated tests:
 
 ```bash
 npm test
 ```
 
-## 📊 Supported Cloud Providers
+## ☁️ Supported Cloud Platforms
 
-| Provider | Platform |
-|---|---|
-| AWS | Amazon Web Services |
-| Azure | Microsoft Azure |
-| GCP | Google Cloud Platform |
+- Amazon Web Services (AWS)
+- Microsoft Azure
+- Google Cloud Platform (GCP)
 
-## 💡 Use Cases
+## 🎯 Project Objectives
 
-- Compare cloud infrastructure costs.
-- Plan cloud migration budgets.
-- Understand cloud resource pricing.
-- Estimate application hosting expenses.
-- Explore cloud computing concepts.
+- Simplify multi-cloud infrastructure cost estimation.
+- Improve cloud budget planning and visibility.
+- Help users evaluate infrastructure pricing across providers.
+- Support informed cloud infrastructure decisions.
+- Provide a centralized interface for comparing cloud resource expenses.
 
-## ⚠️ Pricing Disclaimer
+## 🔮 Future Enhancements
 
-This project uses approximate sample pricing data for selected US regions. It does not fetch live cloud pricing or connect to provider billing accounts. Actual costs may vary depending on region, usage, configuration, and provider pricing changes.
+- Integration with official cloud pricing APIs.
+- Live pricing updates.
+- Cloud billing account integration.
+- Advanced cost analytics and visualizations.
+- AI-powered cloud cost optimization recommendations.
+- Infrastructure usage monitoring.
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
 **Yashwanth K**
 
-- 📧 Email: yashtamilanta@gmail.com
-- 🐙 GitHub: [Yashwanthkarthikeyan23](https://github.com/Yashwanthkarthikeyan23)
-- 💼 LinkedIn: [Yashwanth Karthikeyan](https://www.linkedin.com/)
+Computer Science and Engineering
+
+- **Email:** yashtamilanta@gmail.com
+- **GitHub:** [Yashwanthkarthikeyan23](https://github.com/Yashwanthkarthikeyan23)
+- **LinkedIn:** [Yashwanth Karthikeyan](https://www.linkedin.com/)
 
 ## 📄 License
 
@@ -119,4 +125,4 @@ This project is licensed under the MIT License.
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+**CloudScope – Making Multi-Cloud Cost Estimation Simpler.**
